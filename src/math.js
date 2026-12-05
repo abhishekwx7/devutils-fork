@@ -6,7 +6,11 @@ function subtract(a, b) {
   return a - b;
 }
 
+// Returns the product of two numbers
 function multiply(a, b) {
+  if (typeof a !== "number" || typeof b !== "number") {
+    throw new TypeError("Arguments must be numbers");
+  }
   return a * b;
 }
 
